@@ -1,4 +1,6 @@
-const CourseRow = {{course}}=>{
+
+const CourseRow = ({ course }) => {
+  
     return (
         <tr>
             <td>{course.courseId}</td>

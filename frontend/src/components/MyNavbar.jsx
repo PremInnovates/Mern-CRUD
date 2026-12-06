@@ -1,4 +1,5 @@
 const MyNavbar =() =>{
+    return(
     <nav className="navbar navbar-expand navbar-dark bg-dark">
         <div className="cotainer">
         
@@ -10,8 +11,10 @@ const MyNavbar =() =>{
             <a className="nav-link" href="/add">Add Courses</a>
             <a className="nav-link" href="/view">View Courses</a>
         </div>
+
         </div>
     </nav>
+    )
 }
 
 export default MyNavbar
